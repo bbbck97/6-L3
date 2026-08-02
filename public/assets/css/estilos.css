@@ -1,0 +1,42 @@
+body {
+    background: linear-gradient(180deg, #f8fbff 0%, #f3f6fb 100%);
+    color: #17324d;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.hero {
+    background: radial-gradient(circle at top left, #dceeff 0%, transparent 40%);
+}
+
+.hero-card,
+.card {
+    box-shadow: 0 12px 30px rgba(15, 44, 76, 0.08);
+}
+
+.feature-icon {
+    font-size: 1.8rem;
+}
+
+.cta-card {
+    background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 100%);
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+.btn-outline-primary {
+    color: #2563eb;
+    border-color: #2563eb;
+}
+
+.btn-outline-primary:hover {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
